@@ -54,6 +54,9 @@ function updatePage() {
 
 window.addEventListener('scroll', updatePage);
 
+// UPDATE SAAT HALAMAN PERTAMA DIBUKA
+updatePage();
+
 
 /* ===== SCROLL REVEAL ===== */
 if (typeof ScrollReveal !== 'undefined') {
@@ -153,14 +156,17 @@ const contactForm = document.querySelector('#contact-form');
 const sendButton = document.querySelector('#send-btn');
 const formStatus = document.querySelector('#form-status');
 
-// Inisialisasi EmailJS
+// INISIALISASI EMAILJS
 if (typeof emailjs !== 'undefined') {
-    emailjs.init({
-        publicKey: EMAILJS_PUBLIC_KEY
-    });
+    if (EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY') {
+        emailjs.init({
+            publicKey: EMAILJS_PUBLIC_KEY
+        });
+    }
 }
 
-// Proses pengiriman pesan
+
+// PROSES PENGIRIMAN PESAN
 if (contactForm) {
     contactForm.addEventListener('submit', async function(e) {
         e.preventDefault();
@@ -187,8 +193,11 @@ if (contactForm) {
             return;
         }
 
-        sendButton.disabled = true;
-        sendButton.textContent = 'Sending...';
+        // AMANKAN TOMBOL KIRIM
+        if (sendButton) {
+            sendButton.disabled = true;
+            sendButton.textContent = 'Sending...';
+        }
 
         if (formStatus) {
             formStatus.textContent = '';
@@ -220,8 +229,10 @@ if (contactForm) {
             }
 
         } finally {
-            sendButton.disabled = false;
-            sendButton.textContent = 'Send Message';
+            if (sendButton) {
+                sendButton.disabled = false;
+                sendButton.textContent = 'Send Message';
+            }
         }
     });
 }
@@ -315,7 +326,13 @@ serviceButtons.forEach(button => {
         const category = this.dataset.category;
         const selectedService = serviceData[category];
 
-        if (!selectedService || !servicesSection || !serviceGallery) {
+        if (
+            !selectedService ||
+            !servicesSection ||
+            !serviceGallery ||
+            !galleryTitle ||
+            !galleryDescription
+        ) {
             return;
         }
 
@@ -486,19 +503,26 @@ if (portfolioBack) {
 
 
 /* ===== FLOATING SPARKLES ===== */
-for (let i = 0; i < 22; i++) {
+if (!document.querySelector('.sparkle')) {
 
-    let sparkle = document.createElement('div');
+    for (let i = 0; i < 22; i++) {
 
-    sparkle.className = 'sparkle';
-    sparkle.innerHTML = '✦';
+        let sparkle = document.createElement('div');
 
-    sparkle.style.left = Math.random() * 100 + 'vw';
-    sparkle.style.animationDuration = (5 + Math.random() * 10) + 's';
-    sparkle.style.animationDelay = Math.random() * 5 + 's';
-    sparkle.style.fontSize = (1 + Math.random() * 1.5) + 'rem';
+        sparkle.className = 'sparkle';
+        sparkle.innerHTML = '✦';
 
-    document.body.appendChild(sparkle);
+        sparkle.style.left = Math.random() * 100 + 'vw';
+        sparkle.style.animationDuration =
+            (5 + Math.random() * 10) + 's';
 
-                }
-    
+        sparkle.style.animationDelay =
+            Math.random() * 5 + 's';
+
+        sparkle.style.fontSize =
+            (1 + Math.random() * 1.5) + 'rem';
+
+        document.body.appendChild(sparkle);
+    }
+
+}
