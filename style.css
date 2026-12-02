@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 
 /* ===== GLOBAL ===== */
@@ -415,6 +414,16 @@ span {
     font-size: 1.5rem;
     line-height: 1.7;
     margin: 1rem 0 3rem;
+}
+
+/* ===== GRAPHIC DESIGNER BUTTON SIZE ===== */
+.services-box .service-btn[data-category="graphic"] {
+    display: inline-block;
+    width: auto;
+    padding: .8rem 2rem;
+    font-size: 1.4rem;
+    letter-spacing: .05rem;
+    white-space: nowrap;
 }
 
 /* ===== SERVICE GALLERY ===== */
@@ -1091,21 +1100,4 @@ span {
     }
 
     .education-content h3 {
-        font-size: 2rem;
-    }
-
-    .about-more-info {
-        text-align: left;
-    }
-
-    .portfolio-detail-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        padding: 2rem;
-    }
-
-    .portfolio-detail-image {
-        min-height: 22rem;
-    }
-
- 
+        font-size: 2re
