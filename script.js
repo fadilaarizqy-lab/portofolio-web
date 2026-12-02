@@ -53,6 +53,7 @@ function updatePage() {
 
 window.addEventListener('scroll', updatePage);
 
+
 /* ===== SCROLL REVEAL ===== */
 if (typeof ScrollReveal !== 'undefined') {
     ScrollReveal({
@@ -94,46 +95,215 @@ if (typeof ScrollReveal !== 'undefined') {
     });
 }
 
-/* ===== TYPED JS ===== */
-if (typeof Typed !== 'undefined') {
-    const typed = document.querySelector('.multiple-text');
 
-    if (typed) {
-        new Typed('.multiple-text', {
-            strings: [
-                'Siswa SMK Krian 1 Sidoarjo',
-                'Siswa X RPL 1'
-            ],
-            typeSpeed: 100,
-            backSpeed: 100,
-            backDelay: 1000,
-            loop: true
-        });
+/* ===== LANGUAGE SWITCHER ===== */
+
+let currentLanguage = 'id';
+
+const languageButtons = document.querySelectorAll('.lang-btn');
+
+const translations = {
+
+    id: {
+        greeting: 'Halo, Nama Saya',
+        role: 'Saya Adalah',
+
+        homeDescription:
+            'Saya merupakan siswa SMK Krian 1 Sidoarjo dari jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan pada dunia teknologi dan pemrograman. Selain mengikuti kegiatan pembelajaran di jurusan RPL, saya juga bergabung dalam Axioo Class Program (ACP) sebagai wadah untuk memperluas pengetahuan serta mengasah keterampilan saya di bidang teknologi.',
+
+        aboutHeading: 'About <span>Me</span>',
+
+        aboutDescription:
+            'Sebagai pelajar Rekayasa Perangkat Lunak, saya memiliki ketertarikan pada dunia teknologi dan kreativitas digital. Saya senang mengeksplorasi ide, mempelajari hal-hal baru, serta menggabungkan teknologi dan kreativitas untuk menghasilkan sebuah karya yang menarik dan bermanfaat.\n\nMelalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha mengembangkan kemampuan, memperluas wawasan, serta meningkatkan kualitas diri. Bagi saya, setiap proses merupakan kesempatan untuk tumbuh dan menciptakan sesuatu yang lebih baik.',
+
+        personalInfo: 'Informasi Pribadi',
+        name: 'Nama',
+        address: 'Alamat',
+        school: 'Sekolah',
+        major: 'Jurusan',
+
+        readMore: 'Baca Selengkapnya',
+        readLess: 'Tutup',
+
+        typedTexts: [
+            'Siswa SMK Krian 1 Sidoarjo',
+            'Siswa X RPL 1'
+        ]
+    },
+
+    en: {
+        greeting: 'Hello, My Name Is',
+        role: 'I Am',
+
+        homeDescription:
+            'I am a student at SMK Krian 1 Sidoarjo, majoring in Software Engineering (RPL), with a strong interest in technology and programming. In addition to my regular studies, I am also part of the Axioo Class Program (ACP), which allows me to broaden my knowledge and develop my skills in technology.',
+
+        aboutHeading: 'About <span>Me</span>',
+
+        aboutDescription:
+            'As a Software Engineering student, I have a strong interest in technology and digital creativity. I enjoy exploring ideas, learning new things, and combining technology with creativity to produce meaningful and engaging work.\n\nThrough every experience, lesson, and challenge, I continuously strive to improve my abilities, broaden my knowledge, and develop myself. I believe that every process is an opportunity to grow and create something better.',
+
+        personalInfo: 'Personal Information',
+        name: 'Name',
+        address: 'Address',
+        school: 'School',
+        major: 'Major',
+
+        readMore: 'Read More',
+        readLess: 'Read Less',
+
+        typedTexts: [
+            'Student at SMK Krian 1 Sidoarjo',
+            'Software Engineering Student'
+        ]
     }
+
+};
+
+
+/* ===== TYPED JS ===== */
+
+let typedInstance = null;
+
+function updateTypedText() {
+    const typedElement = document.querySelector('.multiple-text');
+
+    if (!typedElement || typeof Typed === 'undefined') return;
+
+    if (typedInstance) {
+        typedInstance.destroy();
+    }
+
+    typedElement.textContent = '';
+
+    typedInstance = new Typed('.multiple-text', {
+        strings: translations[currentLanguage].typedTexts,
+        typeSpeed: 100,
+        backSpeed: 100,
+        backDelay: 1000,
+        loop: true
+    });
 }
 
+
 /* ===== ABOUT READ MORE ===== */
+
 const aboutReadMore = document.querySelector('#about-read-more');
 const aboutMoreInfo = document.querySelector('#about-more-info');
 
+function updateReadMoreText() {
+    if (!aboutReadMore || !aboutMoreInfo) return;
+
+    const text = translations[currentLanguage];
+
+    aboutReadMore.textContent = aboutMoreInfo.hidden
+        ? text.readMore
+        : text.readLess;
+}
+
 if (aboutReadMore && aboutMoreInfo) {
     aboutReadMore.addEventListener('click', function() {
-        const isHidden = aboutMoreInfo.hidden;
 
-        aboutMoreInfo.hidden = !isHidden;
+        aboutMoreInfo.hidden = !aboutMoreInfo.hidden;
 
-        if (isHidden) {
-            this.textContent = 'Read Less';
+        updateReadMoreText();
 
+        if (!aboutMoreInfo.hidden) {
             aboutMoreInfo.scrollIntoView({
                 behavior: 'smooth',
                 block: 'nearest'
             });
-        } else {
-            this.textContent = 'Read More';
         }
     });
 }
+
+
+/* ===== CHANGE LANGUAGE ===== */
+
+function changeLanguage(language) {
+
+    if (!translations[language]) return;
+
+    currentLanguage = language;
+
+    const text = translations[language];
+
+    // HOME
+    const greeting = document.querySelector('#home-greeting');
+    const role = document.querySelector('#home-role-label');
+    const homeDescription = document.querySelector('#home-description');
+
+    if (greeting) greeting.textContent = text.greeting;
+    if (role) role.textContent = text.role;
+
+    if (homeDescription) {
+        homeDescription.textContent = text.homeDescription;
+    }
+
+    // ABOUT
+    const aboutHeading = document.querySelector('#about-heading');
+    const aboutDescription = document.querySelector('#about-description');
+
+    if (aboutHeading) {
+        aboutHeading.innerHTML = text.aboutHeading;
+    }
+
+    if (aboutDescription) {
+        aboutDescription.textContent = text.aboutDescription;
+    }
+
+    // PERSONAL INFORMATION
+    const personalInfoTitle = document.querySelector('#personal-info-title');
+
+    if (personalInfoTitle) {
+        personalInfoTitle.textContent = text.personalInfo;
+    }
+
+    const labels = {
+        '#info-name-label': text.name,
+        '#info-address-label': text.address,
+        '#info-school-label': text.school,
+        '#info-major-label': text.major
+    };
+
+    Object.keys(labels).forEach(selector => {
+        const element = document.querySelector(selector);
+
+        if (element) {
+            element.textContent = labels[selector];
+        }
+    });
+
+    // READ MORE
+    updateReadMoreText();
+
+    // TYPED ANIMATION
+    updateTypedText();
+
+    // LANGUAGE BUTTON ACTIVE
+    languageButtons.forEach(button => {
+        button.classList.toggle(
+            'active',
+            button.dataset.lang === language
+        );
+    });
+
+    // UPDATE HTML LANGUAGE
+    document.documentElement.lang = language;
+}
+
+
+/* ===== LANGUAGE BUTTON EVENTS ===== */
+
+languageButtons.forEach(button => {
+    button.addEventListener('click', function() {
+        changeLanguage(this.dataset.lang);
+    });
+});
+
+// DEFAULT LANGUAGE
+changeLanguage('id');
+
 
 /* ===== CONTACT FORM WITH EMAILJS ===== */
 
@@ -219,7 +389,9 @@ if (contactForm) {
     });
 }
 
+
 /* ===== SERVICE GALLERY ===== */
+
 const servicesSection = document.querySelector('.services');
 const serviceButtons = document.querySelectorAll('.service-btn');
 const serviceGallery = document.querySelector('.service-gallery');
@@ -228,7 +400,9 @@ const galleryDescription = document.querySelector('#gallery-description');
 const galleryContainer = document.querySelector('#gallery-container');
 const backService = document.querySelector('#back-service');
 
+
 /* ===== DATA KARYA SERVICES ===== */
+
 const serviceData = {
 
     typography: {
@@ -249,7 +423,9 @@ const serviceData = {
 
 };
 
+
 /* ===== DISPLAY GALLERY ===== */
+
 function displayGallery(works) {
     if (!galleryContainer) return;
 
@@ -291,7 +467,9 @@ function displayGallery(works) {
     });
 }
 
+
 /* ===== OPEN SERVICE GALLERY ===== */
+
 serviceButtons.forEach(button => {
     button.addEventListener('click', function(e) {
         e.preventDefault();
@@ -320,7 +498,9 @@ serviceButtons.forEach(button => {
     });
 });
 
+
 /* ===== BACK TO SERVICES ===== */
+
 if (backService) {
     backService.addEventListener('click', function() {
         if (!servicesSection || !serviceGallery) {
@@ -339,7 +519,9 @@ if (backService) {
     });
 }
 
+
 /* ===== PORTFOLIO DETAIL DATA ===== */
+
 const portfolioData = {
 
     wordpress: {
@@ -365,7 +547,9 @@ const portfolioData = {
 
 };
 
+
 /* ===== PORTFOLIO DETAIL ELEMENTS ===== */
+
 const portfolioButtons = document.querySelectorAll('.portfolio-detail-btn');
 const portfolioList = document.querySelector('#portfolio-list');
 const portfolioDetail = document.querySelector('#portfolio-detail');
@@ -377,15 +561,18 @@ const detailDescription = document.querySelector('#detail-description');
 const detailExtra = document.querySelector('#detail-extra');
 const detailLink = document.querySelector('#detail-link');
 
+
 /* ===== TOMBOL DOKUMENTASI TOGA ===== */
+
 const togaDocumentation = document.querySelector('#toga-documentation');
 
-/* Pastikan tombol tersembunyi saat halaman pertama dibuka */
 if (togaDocumentation) {
     togaDocumentation.style.display = 'none';
 }
 
+
 /* ===== OPEN PORTFOLIO DETAIL ===== */
+
 portfolioButtons.forEach(button => {
     button.addEventListener('click', function() {
 
@@ -418,7 +605,6 @@ portfolioButtons.forEach(button => {
             detailExtra.textContent = project.extra;
         }
 
-        /* TOMBOL VIEW PROJECT */
         if (detailLink) {
             if (project.link) {
                 detailLink.href = project.link;
@@ -428,7 +614,6 @@ portfolioButtons.forEach(button => {
             }
         }
 
-        /* DOKUMENTASI TOGA HANYA DI PORTOFOLIO 3 */
         if (togaDocumentation) {
             if (projectName === 'kangkung') {
                 togaDocumentation.style.display = 'inline-flex';
@@ -450,7 +635,9 @@ portfolioButtons.forEach(button => {
     });
 });
 
+
 /* ===== BACK TO PORTFOLIO ===== */
+
 if (portfolioBack) {
     portfolioBack.addEventListener('click', function() {
 
@@ -461,7 +648,6 @@ if (portfolioBack) {
         portfolioDetail.hidden = true;
         portfolioList.hidden = false;
 
-        /* Sembunyikan kembali tombol TOGA */
         if (togaDocumentation) {
             togaDocumentation.style.display = 'none';
         }
@@ -476,7 +662,9 @@ if (portfolioBack) {
     });
 }
 
+
 /* ===== FLOATING SPARKLES ===== */
+
 for (let i = 0; i < 22; i++) {
 
     let sparkle = document.createElement('div');
@@ -491,5 +679,5 @@ for (let i = 0; i < 22; i++) {
 
     document.body.appendChild(sparkle);
 
-        }
-                
+    }
+    
