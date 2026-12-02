@@ -79,7 +79,6 @@ if (typeof ScrollReveal !== 'undefined') {
         origin: 'right'
     });
 
-    /* ANIMASI EDUCATION */
     ScrollReveal().reveal('.education-box', {
         origin: 'bottom',
         distance: '50px',
@@ -97,13 +96,10 @@ if (typeof ScrollReveal !== 'undefined') {
 
 
 /* ===== LANGUAGE SWITCHER ===== */
-
 let currentLanguage = 'id';
-
 const languageButtons = document.querySelectorAll('.lang-btn');
 
 const translations = {
-
     id: {
         greeting: 'Halo, Nama Saya',
         role: 'Saya Adalah',
@@ -157,12 +153,10 @@ const translations = {
             'Software Engineering Student'
         ]
     }
-
 };
 
 
 /* ===== TYPED JS ===== */
-
 let typedInstance = null;
 
 function updateTypedText() {
@@ -188,7 +182,6 @@ function updateTypedText() {
 
 
 /* ===== ABOUT READ MORE ===== */
-
 const aboutReadMore = document.querySelector('#about-read-more');
 const aboutMoreInfo = document.querySelector('#about-more-info');
 
@@ -204,7 +197,6 @@ function updateReadMoreText() {
 
 if (aboutReadMore && aboutMoreInfo) {
     aboutReadMore.addEventListener('click', function() {
-
         aboutMoreInfo.hidden = !aboutMoreInfo.hidden;
 
         updateReadMoreText();
@@ -220,16 +212,12 @@ if (aboutReadMore && aboutMoreInfo) {
 
 
 /* ===== CHANGE LANGUAGE ===== */
-
 function changeLanguage(language) {
-
     if (!translations[language]) return;
 
     currentLanguage = language;
-
     const text = translations[language];
 
-    // HOME
     const greeting = document.querySelector('#home-greeting');
     const role = document.querySelector('#home-role-label');
     const homeDescription = document.querySelector('#home-description');
@@ -241,7 +229,6 @@ function changeLanguage(language) {
         homeDescription.textContent = text.homeDescription;
     }
 
-    // ABOUT
     const aboutHeading = document.querySelector('#about-heading');
     const aboutDescription = document.querySelector('#about-description');
 
@@ -253,7 +240,6 @@ function changeLanguage(language) {
         aboutDescription.textContent = text.aboutDescription;
     }
 
-    // PERSONAL INFORMATION
     const personalInfoTitle = document.querySelector('#personal-info-title');
 
     if (personalInfoTitle) {
@@ -275,13 +261,9 @@ function changeLanguage(language) {
         }
     });
 
-    // READ MORE
     updateReadMoreText();
-
-    // TYPED ANIMATION
     updateTypedText();
 
-    // LANGUAGE BUTTON ACTIVE
     languageButtons.forEach(button => {
         button.classList.toggle(
             'active',
@@ -289,12 +271,8 @@ function changeLanguage(language) {
         );
     });
 
-    // UPDATE HTML LANGUAGE
     document.documentElement.lang = language;
 }
-
-
-/* ===== LANGUAGE BUTTON EVENTS ===== */
 
 languageButtons.forEach(button => {
     button.addEventListener('click', function() {
@@ -302,13 +280,10 @@ languageButtons.forEach(button => {
     });
 });
 
-// DEFAULT LANGUAGE
 changeLanguage('id');
 
 
 /* ===== CONTACT FORM WITH EMAILJS ===== */
-
-// KONFIGURASI EMAILJS
 const EMAILJS_PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
 const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID';
 const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
@@ -317,14 +292,12 @@ const contactForm = document.querySelector('#contact-form');
 const sendButton = document.querySelector('#send-btn');
 const formStatus = document.querySelector('#form-status');
 
-// Inisialisasi EmailJS
 if (typeof emailjs !== 'undefined') {
     emailjs.init({
         publicKey: EMAILJS_PUBLIC_KEY
     });
 }
 
-// Proses pengiriman pesan
 if (contactForm) {
     contactForm.addEventListener('submit', async function(e) {
         e.preventDefault();
@@ -392,7 +365,6 @@ if (contactForm) {
 
 
 /* ===== SERVICE GALLERY ===== */
-
 const servicesSection = document.querySelector('.services');
 const serviceButtons = document.querySelectorAll('.service-btn');
 const serviceGallery = document.querySelector('.service-gallery');
@@ -401,33 +373,27 @@ const galleryDescription = document.querySelector('#gallery-description');
 const galleryContainer = document.querySelector('#gallery-container');
 const backService = document.querySelector('#back-service');
 
+
 /* ===== DATA KARYA SERVICES ===== */
-
 const serviceData = {
-
     typography: {
         title: 'Typography Designer',
-        description: 'Berikut adalah kumpulan karya tipografi yang telah saya buat.',
+        description: 'Berikut adalah hasil karya tipografi yang saya buat menggunakan Canva.',
         works: [
-            // Tambahkan karya PNG tipografi kamu di sini
-        ]
-    },
-
-    graphic: {
-        title: 'Graphic Designer',
-        description: 'Berikut adalah kumpulan hasil karya desain grafis yang telah saya buat.',
-        works: [
-            // Tambahkan karya PNG desain grafis kamu di sini
+            {
+                image: 'tipografi.jpg',
+                title: 'Typography Design'
+            }
         ]
     }
-
 };
 
 
 /* ===== DISPLAY GALLERY ===== */
-
 function displayGallery(works) {
     if (!galleryContainer) return;
+
+    galleryContainer.innerHTML = '';
 
     if (!works || works.length === 0) {
         galleryContainer.innerHTML = `
@@ -439,8 +405,6 @@ function displayGallery(works) {
         `;
         return;
     }
-
-    galleryContainer.innerHTML = '';
 
     works.forEach(work => {
         const galleryItem = document.createElement('div');
@@ -468,21 +432,35 @@ function displayGallery(works) {
 }
 
 
-/* ===== OPEN SERVICE GALLERY ===== */
-
+/* ===== OPEN TYPOGRAPHY GALLERY ===== */
 serviceButtons.forEach(button => {
     button.addEventListener('click', function(e) {
         e.preventDefault();
 
         const category = this.dataset.category;
+
+        if (category === 'graphic') {
+            window.open(
+                'https://canva.link/x0vgr9j4078bqlv',
+                '_blank',
+                'noopener,noreferrer'
+            );
+            return;
+        }
+
         const selectedService = serviceData[category];
 
         if (!selectedService || !servicesSection || !serviceGallery) {
             return;
         }
 
-        galleryTitle.textContent = selectedService.title;
-        galleryDescription.textContent = selectedService.description;
+        if (galleryTitle) {
+            galleryTitle.textContent = selectedService.title;
+        }
+
+        if (galleryDescription) {
+            galleryDescription.textContent = selectedService.description;
+        }
 
         displayGallery(selectedService.works);
 
@@ -500,12 +478,9 @@ serviceButtons.forEach(button => {
 
 
 /* ===== BACK TO SERVICES ===== */
-
 if (backService) {
     backService.addEventListener('click', function() {
-        if (!servicesSection || !serviceGallery) {
-            return;
-        }
+        if (!servicesSection || !serviceGallery) return;
 
         serviceGallery.classList.remove('active');
         servicesSection.classList.remove('viewing-gallery');
@@ -521,9 +496,7 @@ if (backService) {
 
 
 /* ===== PORTFOLIO DETAIL DATA ===== */
-
 const portfolioData = {
-
     wordpress: {
         title: 'WordPress',
         description: 'WordPress merupakan platform yang digunakan untuk membuat dan mengelola website. Dalam proyek ini, saya mempelajari materi perakitan PC maupun komputer sebagai bagian dari proses pembelajaran.',
@@ -544,12 +517,10 @@ const portfolioData = {
         extra: 'Hal yang dipelajari: proses budi daya kangkung dan pentingnya menjaga ketahanan pangan.',
         link: ''
     }
-
 };
 
 
 /* ===== PORTFOLIO DETAIL ELEMENTS ===== */
-
 const portfolioButtons = document.querySelectorAll('.portfolio-detail-btn');
 const portfolioList = document.querySelector('#portfolio-list');
 const portfolioDetail = document.querySelector('#portfolio-detail');
@@ -563,7 +534,6 @@ const detailLink = document.querySelector('#detail-link');
 
 
 /* ===== TOMBOL DOKUMENTASI TOGA ===== */
-
 const togaDocumentation = document.querySelector('#toga-documentation');
 
 if (togaDocumentation) {
@@ -572,16 +542,12 @@ if (togaDocumentation) {
 
 
 /* ===== OPEN PORTFOLIO DETAIL ===== */
-
 portfolioButtons.forEach(button => {
     button.addEventListener('click', function() {
-
         const projectName = this.dataset.project;
         const project = portfolioData[projectName];
 
-        if (!project || !portfolioList || !portfolioDetail) {
-            return;
-        }
+        if (!project || !portfolioList || !portfolioDetail) return;
 
         const projectBox = this.closest('.portfolio-box');
         const projectImage = projectBox
@@ -615,11 +581,8 @@ portfolioButtons.forEach(button => {
         }
 
         if (togaDocumentation) {
-            if (projectName === 'kangkung') {
-                togaDocumentation.style.display = 'inline-flex';
-            } else {
-                togaDocumentation.style.display = 'none';
-            }
+            togaDocumentation.style.display =
+                projectName === 'kangkung' ? 'inline-flex' : 'none';
         }
 
         portfolioList.hidden = true;
@@ -636,13 +599,9 @@ portfolioButtons.forEach(button => {
 
 
 /* ===== BACK TO PORTFOLIO ===== */
-
 if (portfolioBack) {
     portfolioBack.addEventListener('click', function() {
-
-        if (!portfolioList || !portfolioDetail) {
-            return;
-        }
+        if (!portfolioList || !portfolioDetail) return;
 
         portfolioDetail.hidden = true;
         portfolioList.hidden = false;
@@ -662,9 +621,7 @@ if (portfolioBack) {
 
 
 /* ===== FLOATING SPARKLES ===== */
-
 for (let i = 0; i < 22; i++) {
-
     let sparkle = document.createElement('div');
 
     sparkle.className = 'sparkle';
@@ -676,5 +633,5 @@ for (let i = 0; i < 22; i++) {
     sparkle.style.fontSize = (1 + Math.random() * 1.5) + 'rem';
 
     document.body.appendChild(sparkle);
-        }
-        
+    }
+            
