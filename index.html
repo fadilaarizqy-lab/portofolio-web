@@ -1,446 +1,449 @@
+<!DOCTYPE html>  <html lang="id">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Responsive Personal Portfolio</title>  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">  
+<link rel="stylesheet" href="style.css">
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Personal Portfolio</title>
+</head>  
+<body>  <!-- HEADER -->  
+<header class="header">  
+    <a href="#" class="logo">Padill.</a>  
 
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <nav class="navbar">  
+        <a href="#home" class="active">Home</a>  
+        <a href="#about">About</a>  
+        <a href="#education">Education</a>  
+        <a href="#services">Services</a>  
+        <a href="#portfolio">Portfolio</a>  
+        <a href="#achievements">Achievements</a>  
+        <a href="#contact">Contact</a>  
+    </nav>  
 
-    <!-- HEADER -->
-    <header class="header">
-        <a href="#" class="logo">Padill.</a>
+    <!-- LANGUAGE SWITCHER -->  
+    <div class="language-switcher">  
+        <button type="button" class="lang-btn active" data-lang="id">ID</button>  
+        <span>|</span>  
+        <button type="button" class="lang-btn" data-lang="en">EN</button>  
+    </div>  
 
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <i class='bx bx-menu' id="menu-icon"></i>  
+</header>  
 
-        <div class="language-switcher">
-            <button type="button" class="lang-btn active" data-lang="id">ID</button>
-            <span>|</span>
-            <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
+<!-- HOME -->  
+<section class="home" id="home">  
+    <div class="home-content">  
 
-        <i class='bx bx-menu' id="menu-icon"></i>
-    </header>
+        <h3 id="home-greeting">Halo, Nama Saya</h3>  
 
-    <!-- HOME -->
-    <section class="home" id="home">
-        <div class="home-content">
+        <h1>Fadil'la Arizqy Pratama</h1>  
 
-            <h3 id="home-greeting">Halo, Nama Saya</h3>
-            <h1>Fadil'la Arizqy Pratama</h1>
+        <h3>  
+            <span id="home-role-label">Saya Adalah</span>  
+            <span class="multiple-text"></span>  
+        </h3>  
 
-            <h3>
-                <span id="home-role-label">Saya Adalah</span>
-                <span class="multiple-text"></span>
-            </h3>
+        <p id="home-description">  
+            Saya merupakan siswa SMK Krian 1 Sidoarjo dari jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan pada dunia teknologi dan pemrograman. Selain mengikuti kegiatan pembelajaran di jurusan RPL, saya juga bergabung dalam Axioo Class Program (ACP) sebagai wadah untuk memperluas pengetahuan serta mengasah keterampilan saya di bidang teknologi.  
+        </p>  
 
-            <p id="home-description">
-                Saya merupakan siswa SMK Krian 1 Sidoarjo dari jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan pada dunia teknologi dan pemrograman. Selain mengikuti kegiatan pembelajaran di jurusan RPL, saya juga bergabung dalam Axioo Class Program (ACP) sebagai wadah untuk memperluas pengetahuan serta mengasah keterampilan saya di bidang teknologi.
-            </p>
+        <div class="social-media">  
+            <a href="https://wa.me/62895428460832"><i class='bx bxl-whatsapp'></i></a>  
+            <a href="https://www.tiktok.com/@padill.jpg"><i class='bx bxl-tiktok'></i></a>  
+            <a href="https://www.instagram.com/_pdilzy/"><i class='bx bxl-instagram-alt'></i></a>  
+            <a href="#"><i class='bx bxl-facebook'></i></a>  
+            <a href="https://www.linkedin.com/in/fadila-arizqy-406164435" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>  
+        </div>  
 
-            <div class="social-media">
-                <a href="https://wa.me/62895428460832"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://www.tiktok.com/@padill.jpg"><i class='bx bxl-tiktok'></i></a>
-                <a href="https://www.instagram.com/_pdilzy/"><i class='bx bxl-instagram-alt'></i></a>
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.linkedin.com/in/fadila-arizqy-406164435" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
-            </div>
+        <a href="./CV-Fadil-Arizqy-Pratama%20(1).pdf" class="btn" download>  
+            <i class='bx bx-download'></i> Download CV  
+        </a>  
 
-            <a href="./CV-Fadil-Arizqy-Pratama%20(1).pdf" class="btn" download>
-                <i class='bx bx-download'></i> Download CV
-            </a>
+    </div>  
 
-        </div>
+    <div class="home-img">  
+        <img src="foto1.jpg" alt="Profile Picture">  
+    </div>  
+</section>  
 
-        <div class="home-img">
-            <img src="foto1.jpg" alt="Profile Picture">
-        </div>
-    </section>
+<!-- ABOUT -->  
+<section class="about" id="about">  
 
-    <!-- ABOUT -->
-    <section class="about" id="about">
+    <div class="about-img">  
+        <img src="foto2.jpg" alt="About portfolio-layer">  
+    </div>  
 
-        <div class="about-img">
-            <img src="foto2.jpg" alt="About portfolio-layer">
-        </div>
+    <div class="about-content">  
 
-        <div class="about-content">
+        <h2 class="heading" id="about-heading">  
+            About <span>Me</span>  
+        </h2>  
 
-            <h2 class="heading" id="about-heading">
-                About <span>Me</span>
-            </h2>
+        <h3>Frontend Developer!</h3>  
 
-            <h3>Frontend Developer!</h3>
-
-            <p id="about-description">Sebagai pelajar Rekayasa Perangkat Lunak, saya memiliki ketertarikan pada dunia teknologi dan kreativitas digital. Saya senang mengeksplorasi ide, mempelajari hal-hal baru, serta menggabungkan teknologi dan kreativitas untuk menghasilkan sebuah karya yang menarik dan bermanfaat.
+        <p id="about-description">Sebagai pelajar Rekayasa Perangkat Lunak, saya memiliki ketertarikan pada dunia teknologi dan kreativitas digital. Saya senang mengeksplorasi ide, mempelajari hal-hal baru, serta menggabungkan teknologi dan kreativitas untuk menghasilkan sebuah karya yang menarik dan bermanfaat.
 
 Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha mengembangkan kemampuan, memperluas wawasan, serta meningkatkan kualitas diri. Bagi saya, setiap proses merupakan kesempatan untuk tumbuh dan menciptakan sesuatu yang lebih baik.</p>
 
-            <a href="javascript:void(0)" class="btn" id="about-read-more">Read More</a>
-
-            <div class="about-more-info" id="about-more-info" hidden>
-
-                <h3 id="personal-info-title">Personal Information</h3>
-
-                <table class="about-info-table">
-                    <tr>
-                        <th id="info-name-label">Name</th>
-                        <td>Fadil'la Arizqy Pratama</td>
-                    </tr>
-                    <tr>
-                        <th id="info-address-label">Address</th>
-                        <td id="info-address-value">Krian, Sidoarjo, Jawa Timur</td>
-                    </tr>
-                    <tr>
-                        <th id="info-school-label">School</th>
-                        <td>SMK Krian 1 Sidoarjo</td>
-                    </tr>
-                    <tr>
-                        <th id="info-major-label">Major</th>
-                        <td id="info-major-value">Rekayasa Perangkat Lunak (RPL)</td>
-                    </tr>
-                </table>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="education" id="education">
-        <h2 class="heading">My <span>Education</span></h2>
-
-        <div class="education-container">
-
-            <div class="education-box">
-                <div class="education-icon">
-                    <i class='bx bxs-school'></i>
-                </div>
-                <div class="education-content">
-                    <span class="education-year">2017 – 2023</span>
-                    <h3>SDN Watugolong 2</h3>
-                    <p>Sekolah Dasar</p>
-                </div>
-            </div>
-
-            <div class="education-box">
-                <div class="education-icon">
-                    <i class='bx bxs-graduation'></i>
-                </div>
-                <div class="education-content">
-                    <span class="education-year">2023 – 2026</span>
-                    <h3>MTsN 2 Sidoarjo</h3>
-                    <p>Madrasah Tsanawiyah</p>
-                </div>
-            </div>
-
-            <div class="education-box">
-                <div class="education-icon">
-                    <i class='bx bx-laptop'></i>
-                </div>
-                <div class="education-content">
-                    <span class="education-year">2026 – Sekarang</span>
-                    <h3>SMK Krian 1 Sidoarjo</h3>
-                    <p>Rekayasa Perangkat Lunak (RPL)</p>
-                    <p class="education-extra">Axioo Class Program (ACP)</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="services" id="services">
-        <h2 class="heading">My <span>Services</span></h2>
-
-        <div class="services-container">
-
-            <div class="services-box">
-                <i class='bx bx-text'></i>
-                <h3>Typography Designer</h3>
-                <p>Membuat karya tipografi dengan menggabungkan kreativitas, pemilihan font, dan tata letak untuk menghasilkan desain yang menarik.</p>
-                <a href="#service-gallery" class="btn service-btn" data-category="typography">View My Works</a>
-            </div>
-
-            <div class="services-box">
-                <i class='bx bx-palette'></i>
-                <h3>Graphic Designer</h3>
-                <p>Membuat berbagai karya desain grafis seperti poster, banner, dan kebutuhan visual lainnya.</p>
-                <a href="https://canva.link/zhzlbti6jo48lc2" class="btn" target="_blank" rel="noopener noreferrer">
-                    <i class='bx bx-link-external'></i> View My Works
-                </a>
-            </div>
-
-        </div>
-
-        <!-- TYPOGRAPHY GALLERY -->
-        <div class="service-gallery" id="service-gallery">
-
-            <button class="btn back-service" id="back-service">
-                <i class='bx bx-arrow-back'></i> Back to Services
-            </button>
-
-            <h2 class="heading" id="gallery-title">My Typography Works</h2>
-            <p class="gallery-description" id="gallery-description">
-                Beberapa hasil karya tipografi yang saya buat.
-            </p>
-
-            <div class="gallery-container" id="gallery-container">
-
-                <div class="gallery-empty">
-                    <img src="tipografi.jpg" alt="Hasil karya tipografi Fadil" style="width:100%; max-width:450px; border-radius:15px;">
-                    <h3>Typography Design</h3>
-                    <p>Hasil karya desain tipografi menggunakan Canva.</p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PORTFOLIO -->
-    <section class="portfolio" id="portfolio">
-        <h2 class="heading">Latest <span>Project</span></h2>
-
-        <div class="portfolio-container" id="portfolio-list">
-
-            <div class="portfolio-box">
-                <img src="portofolio1.jpg" alt="Project WordPress">
-                <div class="portfolio-layer">
-                    <h4>WordPress</h4>
-                    <p>Proyek pembelajaran perakitan PC maupun komputer.</p>
-                    <button type="button" class="portfolio-detail-btn" data-project="wordpress" aria-label="Lihat detail WordPress">
-                        <i class='bx bx-link-external'></i>
-                    </button>
-                </div>
-            </div>
-
-            <div class="portfolio-box">
-                <img src="portofolio2.jpg" alt="Project Google Colab">
-                <div class="portfolio-layer">
-                    <h4>Google Colab</h4>
-                    <p>Belajar dan menjalankan coding Python secara online.</p>
-                    <button type="button" class="portfolio-detail-btn" data-project="colab" aria-label="Lihat detail Google Colab">
-                        <i class='bx bx-link-external'></i>
-                    </button>
-                </div>
-            </div>
-
-            <div class="portfolio-box">
-                <img src="portofolio3.jpg" alt="Project Budi Daya Kangkung">
-                <div class="portfolio-layer">
-                    <h4>Budi Daya Kangkung dan Ketahanan Pangan</h4>
-                    <p>Mempelajari budi daya kangkung beserta proses penanamannya.</p>
-                    <button type="button" class="portfolio-detail-btn" data-project="kangkung" aria-label="Lihat detail Budi Daya Kangkung">
-                        <i class='bx bx-link-external'></i>
-                    </button>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="portfolio-detail" id="portfolio-detail" hidden>
-
-            <button type="button" class="btn portfolio-back-btn" id="portfolio-back">
-                <i class='bx bx-arrow-back'></i> Back to Portfolio
-            </button>
-
-            <div class="portfolio-detail-content">
-
-                <div class="portfolio-detail-image">
-                    <img src="" alt="Project Preview" id="detail-image">
-                </div>
-
-                <div class="portfolio-detail-text">
-                    <h2 id="detail-title">Project Title</h2>
-                    <p id="detail-description">Deskripsi proyek akan ditampilkan di sini.</p>
-                    <div class="portfolio-detail-extra" id="detail-extra"></div>
-
-                    <a href="#" target="_blank" rel="noopener noreferrer" class="btn" id="detail-link">
-                        <i class='bx bx-link-external'></i> View Project
-                    </a>
-
-                    <a href="https://drive.google.com/drive/folders/1ftGlvbVgua8xS9YlnPD0QStskaYRs6bs"
-                       target="_blank" rel="noopener noreferrer" class="btn" id="toga-documentation" hidden>
-                        <i class='bx bxl-google'></i>
-                        Dokumentasi Tanaman TOGA
-                    </a>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ACHIEVEMENTS -->
-    <section class="achievements" id="achievements">
-        <h2 class="heading">My <span>Achievements</span></h2>
-
-        <div class="achievement-container">
-
-            <div class="achievement-box">
-                <a href="sertifikat1.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat1.jpg" alt="Sertifikat 1">
-                </a>
-                <h3>Sertifikat 1</h3>
-                <p>Mengikuti Festival Literasi yang diselenggarakan oleh Dinas Pendidikan dan Kebudayaan Kabupaten Sidoarjo. Dalam kegiatan ini, saya berpartisipasi dengan menulis sebuah puisi berjudul "Kotaku yang Ke-2".</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat2.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat2.jpg" alt="Sertifikat 2">
-                </a>
-                <h3>Sertifikat 2</h3>
-                <p>Mengikuti ajang lomba GEMILANG SMANIVDA IV yang diselenggarakan oleh Pramuka SMA Negeri 4 Sidoarjo pada tanggal 4 November 2023.</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat3.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat3.jpg" alt="Sertifikat 3">
-                </a>
-                <h3>Sertifikat 3</h3>
-                <p>Mengikuti ajang lomba PPBT yang diselenggarakan oleh Kwartir Cabang Sidoarjo dalam rangka memperingati Hari Baden-Powell ke-167. Kegiatan ini dilaksanakan pada tanggal 2 Maret 2024 di SMP Negeri 3 Sidoarjo.</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat4.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat4.jpg" alt="Sertifikat 4">
-                </a>
-                <h3>Sertifikat 4</h3>
-                <p>Mengikuti lomba Rally Bersepeda yang diselenggarakan oleh Kwartir Ranting Krian pada tanggal 25 Agustus 2025. Kegiatan dimulai di SDN Terungkulon dan berakhir di SDN Keboharan. Dalam perlombaan tingkat SMP/MTs ini, saya berhasil meraih Juara Utama 3.</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat5.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat5.jpg" alt="Sertifikat 5">
-                </a>
-                <h3>Sertifikat 5</h3>
-                <p>Mengikuti ajang lomba WARRIOR VI yang diselenggarakan oleh SMA Al Islam Krian pada tanggal 11 Januari 2026 tingkat Penggalang SMP/MTs. Dalam kegiatan ini, saya berhasil meraih beberapa prestasi, yaitu Juara 1 Paracord Putra, Harapan 1 Paracord Putri, Harapan 3 Scout Chef Putri, Harapan 1 Mini Pionering Putra, Harapan 1 Mini Pionering Putri, dan Harapan 3 PPBT.</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat6.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat6.jpg" alt="Sertifikat 6">
-                </a>
-                <h3>Sertifikat 6</h3>
-                <p>Mengikuti sertifikasi HTML melalui platform SoloLearn. Melalui pembelajaran dan sertifikasi ini, saya memperoleh pemahaman mengenai dasar-dasar HTML serta cara menggunakannya untuk membuat dan menyusun struktur halaman website.</p>
-            </div>
-
-            <div class="achievement-box">
-                <a href="sertifikat7.jpg" target="_blank" rel="noopener">
-                    <img src="sertifikat7.jpg" alt="Sertifikat Introduction to CSS">
-                </a>
-                <h3>Sertifikat 7</h3>
-                <p>Menyelesaikan kursus Introduction to CSS melalui platform SoloLearn pada tanggal 16 November 2026. Melalui kursus ini, saya mempelajari dasar-dasar CSS serta pemahaman mengenai cara mengatur tampilan, warna, tata letak, dan desain halaman website agar lebih menarik dan responsif.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me!</span></h2>
-
-        <div class="contact-info">
-
-            <a href="mailto:fadilaarizqy@gmail.com" class="contact-item">
-                <i class='bx bx-envelope'></i>
-                <div>
-                    <h3>Email</h3>
-                    <p>fadilaarizqy@gmail.com</p>
-                </div>
-            </a>
-
-            <a href="https://wa.me/62895428460832"
-               target="_blank" rel="noopener noreferrer"
-               class="contact-item">
-                <i class='bx bxl-whatsapp'></i>
-                <div>
-                    <h3>WhatsApp</h3>
-                    <p>0895428460832</p>
-                </div>
-            </a>
-
-            <div class="contact-item">
-                <i class='bx bx-map'></i>
-                <div>
-                    <h3>Location</h3>
-                    <p>Krian, Sidoarjo, Jawa Timur</p>
-                </div>
-            </div>
-
-        </div>
-
-        <form id="contact-form">
-
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="text" name="from_name" placeholder="Full Name" required>
-                    <span class="focus"></span>
-                </div>
-
-                <div class="input-field">
-                    <input type="email" name="from_email" placeholder="Email Address" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="tel" name="phone" placeholder="Mobile Number">
-                    <span class="focus"></span>
-                </div>
-
-                <div class="input-field">
-                    <input type="text" name="subject" placeholder="Email Subject" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-
-            <div class="textarea-field">
-                <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
-                <span class="focus"></span>
-            </div>
-
-            <div class="btn-box btns">
-                <button type="submit" class="btn" id="send-btn">Send Message</button>
-            </div>
-
-            <p id="form-status" role="status" aria-live="polite"></p>
-
-        </form>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; 2026 | All Rights Reserved.</p>
-        </div>
-
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
-    </footer>
-
-    <!-- JAVASCRIPT LIBRARIES -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-    <script src="script.js"></script>
-
-</body>
-                        </html>
-                                        
+<a href="javascript:void(0)" class="btn" id="about-read-more">Read More</a>  
+
+        <div class="about-more-info" id="about-more-info" hidden>  
+
+            <h3 id="personal-info-title">Personal Information</h3>  
+
+            <table class="about-info-table">  
+                <tr>  
+                    <th id="info-name-label">Name</th>  
+                    <td>Fadil'la Arizqy Pratama</td>  
+                </tr>  
+
+                <tr>  
+                    <th id="info-address-label">Address</th>  
+                    <td id="info-address-value">Krian, Sidoarjo, Jawa Timur</td>  
+                </tr>  
+
+                <tr>  
+                    <th id="info-school-label">School</th>  
+                    <td>SMK Krian 1 Sidoarjo</td>  
+                </tr>  
+
+                <tr>  
+                    <th id="info-major-label">Major</th>  
+                    <td id="info-major-value">Rekayasa Perangkat Lunak (RPL)</td>  
+                </tr>  
+            </table>  
+        </div>  
+
+    </div>  
+</section>  
+
+<!-- EDUCATION -->  
+<section class="education" id="education">  
+    <h2 class="heading">My <span>Education</span></h2>  
+
+    <div class="education-container">  
+
+        <div class="education-box">  
+            <div class="education-icon">  
+                <i class='bx bxs-school'></i>  
+            </div>  
+            <div class="education-content">  
+                <span class="education-year">2017 – 2023</span>  
+                <h3>SDN Watugolong 2</h3>  
+                <p>Sekolah Dasar</p>  
+            </div>  
+        </div>  
+
+        <div class="education-box">  
+            <div class="education-icon">  
+                <i class='bx bxs-graduation'></i>  
+            </div>  
+            <div class="education-content">  
+                <span class="education-year">2023 – 2026</span>  
+                <h3>MTsN 2 Sidoarjo</h3>  
+                <p>Madrasah Tsanawiyah</p>  
+            </div>  
+        </div>  
+
+        <div class="education-box">  
+            <div class="education-icon">  
+                <i class='bx bx-laptop'></i>  
+            </div>  
+            <div class="education-content">  
+                <span class="education-year">2026 – Sekarang</span>  
+                <h3>SMK Krian 1 Sidoarjo</h3>  
+                <p>Rekayasa Perangkat Lunak (RPL)</p>  
+                <p class="education-extra">Axioo Class Program (ACP)</p>  
+            </div>  
+        </div>  
+
+    </div>  
+</section>  
+
+<!-- SERVICES -->  
+<section class="services" id="services">  
+    <h2 class="heading">My <span>Services</span></h2>  
+
+    <div class="services-container">  
+
+        <div class="services-box">  
+            <i class='bx bx-text'></i>  
+            <h3>Typography Designer</h3>  
+            <p>Membuat karya tipografi dengan menggabungkan kreativitas, pemilihan font, dan tata letak untuk menghasilkan desain yang menarik.</p>  
+            <a href="#service-gallery" class="btn service-btn" data-category="typography">View My Works</a>  
+        </div>  
+
+        <div class="services-box">  
+            <i class='bx bx-palette'></i>  
+            <h3>Graphic Designer</h3>  
+            <p>Membuat berbagai karya desain grafis seperti poster, banner, dan kebutuhan visual lainnya.</p>  
+            <a href="#service-gallery" class="btn service-btn" data-category="graphic">View My Works</a>  
+        </div>  
+
+    </div>  
+
+    <!-- SERVICE GALLERY -->  
+    <div class="service-gallery" id="service-gallery">  
+
+        <button class="btn back-service" id="back-service">  
+            <i class='bx bx-arrow-back'></i> Back to Services  
+        </button>  
+
+        <h2 class="heading" id="gallery-title"></h2>  
+        <p class="gallery-description" id="gallery-description"></p>  
+
+        <div class="gallery-container" id="gallery-container">  
+            <div class="gallery-empty">  
+                <i class='bx bx-folder-open'></i>  
+                <h3>My Works</h3>  
+                <p>Hasil karya akan ditampilkan di sini.</p>  
+            </div>  
+        </div>  
+
+    </div>  
+</section>  
+
+<!-- PORTFOLIO -->  
+<section class="portfolio" id="portfolio">  
+    <h2 class="heading">Latest <span>Project</span></h2>  
+
+    <div class="portfolio-container" id="portfolio-list">  
+
+        <div class="portfolio-box">  
+            <img src="portofolio1.jpg" alt="Project WordPress">  
+            <div class="portfolio-layer">  
+                <h4>WordPress</h4>  
+                <p>Proyek pembelajaran perakitan PC maupun komputer.</p>  
+                <button type="button" class="portfolio-detail-btn" data-project="wordpress" aria-label="Lihat detail WordPress">  
+                    <i class='bx bx-link-external'></i>  
+                </button>  
+            </div>  
+        </div>  
+
+        <div class="portfolio-box">  
+            <img src="portofolio2.jpg" alt="Project Google Colab">  
+            <div class="portfolio-layer">  
+                <h4>Google Colab</h4>  
+                <p>Belajar dan menjalankan coding Python secara online.</p>  
+                <button type="button" class="portfolio-detail-btn" data-project="colab" aria-label="Lihat detail Google Colab">  
+                    <i class='bx bx-link-external'></i>  
+                </button>  
+            </div>  
+        </div>  
+
+        <div class="portfolio-box">  
+            <img src="portofolio3.jpg" alt="Project Budi Daya Kangkung">  
+            <div class="portfolio-layer">  
+                <h4>Budi Daya Kangkung dan Ketahanan Pangan</h4>  
+                <p>Mempelajari budi daya kangkung beserta proses penanamannya.</p>  
+                <button type="button" class="portfolio-detail-btn" data-project="kangkung" aria-label="Lihat detail Budi Daya Kangkung">  
+                    <i class='bx bx-link-external'></i>  
+                </button>  
+            </div>  
+        </div>  
+
+    </div>  
+
+    <!-- DETAIL PROJECT -->  
+    <div class="portfolio-detail" id="portfolio-detail" hidden>  
+
+        <button type="button" class="btn portfolio-back-btn" id="portfolio-back">  
+            <i class='bx bx-arrow-back'></i> Back to Portfolio  
+        </button>  
+
+        <div class="portfolio-detail-content">  
+
+            <div class="portfolio-detail-image">  
+                <img src="" alt="Project Preview" id="detail-image">  
+            </div>  
+
+            <div class="portfolio-detail-text">  
+                <h2 id="detail-title">Project Title</h2>  
+
+                <p id="detail-description">Deskripsi proyek akan ditampilkan di sini.</p>  
+
+                <div class="portfolio-detail-extra" id="detail-extra"></div>  
+
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn" id="detail-link">  
+                    <i class='bx bx-link-external'></i> View Project  
+                </a>  
+
+                <a href="https://drive.google.com/drive/folders/1ftGlvbVgua8xS9YlnPD0QStskaYRs6bs"  
+                   target="_blank"  
+                   rel="noopener noreferrer"  
+                   class="btn"  
+                   id="toga-documentation"  
+                   hidden>  
+                    <i class='bx bxl-google'></i>  
+                    Dokumentasi Tanaman TOGA  
+                </a>  
+
+            </div>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- ACHIEVEMENTS -->  
+<section class="achievements" id="achievements">  
+    <h2 class="heading">My <span>Achievements</span></h2>  
+
+    <div class="achievement-container">  
+
+        <div class="achievement-box">  
+            <a href="sertifikat1.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat1.jpg" alt="Sertifikat 1">  
+            </a>  
+            <h3>Sertifikat 1</h3>  
+            <p>Mengikuti Festival Literasi yang diselenggarakan oleh Dinas Pendidikan dan Kebudayaan Kabupaten Sidoarjo. Dalam kegiatan ini, saya berpartisipasi dengan menulis sebuah puisi berjudul "Kotaku yang Ke-2".</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat2.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat2.jpg" alt="Sertifikat 2">  
+            </a>  
+            <h3>Sertifikat 2</h3>  
+            <p>Mengikuti ajang lomba GEMILANG SMANIVDA IV yang diselenggarakan oleh Pramuka SMA Negeri 4 Sidoarjo pada tanggal 4 November 2023.</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat3.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat3.jpg" alt="Sertifikat 3">  
+            </a>  
+            <h3>Sertifikat 3</h3>  
+            <p>Mengikuti ajang lomba PPBT yang diselenggarakan oleh Kwartir Cabang Sidoarjo dalam rangka memperingati Hari Baden-Powell ke-167. Kegiatan ini dilaksanakan pada tanggal 2 Maret 2024 di SMP Negeri 3 Sidoarjo.</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat4.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat4.jpg" alt="Sertifikat 4">  
+            </a>  
+            <h3>Sertifikat 4</h3>  
+            <p>Mengikuti lomba Rally Bersepeda yang diselenggarakan oleh Kwartir Ranting Krian pada tanggal 25 Agustus 2025. Kegiatan dimulai di SDN Terungkulon dan berakhir di SDN Keboharan. Dalam perlombaan tingkat SMP/MTs ini, saya berhasil meraih Juara Utama 3.</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat5.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat5.jpg" alt="Sertifikat 5">  
+            </a>  
+            <h3>Sertifikat 5</h3>  
+            <p>Mengikuti ajang lomba WARRIOR VI yang diselenggarakan oleh SMA Al Islam Krian pada tanggal 11 Januari 2026 tingkat Penggalang SMP/MTs. Dalam kegiatan ini, saya berhasil meraih beberapa prestasi, yaitu Juara 1 Paracord Putra, Harapan 1 Paracord Putri, Harapan 3 Scout Chef Putri, Harapan 1 Mini Pionering Putra, Harapan 1 Mini Pionering Putri, dan Harapan 3 PPBT.</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat6.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat6.jpg" alt="Sertifikat 6">  
+            </a>  
+            <h3>Sertifikat 6</h3>  
+            <p>Mengikuti sertifikasi HTML melalui platform SoloLearn. Melalui pembelajaran dan sertifikasi ini, saya memperoleh pemahaman mengenai dasar-dasar HTML serta cara menggunakannya untuk membuat dan menyusun struktur halaman website.</p>  
+        </div>  
+
+        <div class="achievement-box">  
+            <a href="sertifikat7.jpg" target="_blank" rel="noopener">  
+                <img src="sertifikat7.jpg" alt="Sertifikat Introduction to CSS">  
+            </a>  
+            <h3>Sertifikat 7</h3>  
+            <p>Menyelesaikan kursus Introduction to CSS melalui platform SoloLearn pada tanggal 16 November 2026. Melalui kursus ini, saya mempelajari dasar-dasar CSS serta pemahaman mengenai cara mengatur tampilan, warna, tata letak, dan desain halaman website agar lebih menarik dan responsif.</p>  
+        </div>  
+
+    </div>  
+</section>  
+
+<!-- CONTACT -->  
+<section class="contact" id="contact">  
+    <h2 class="heading">Contact <span>Me!</span></h2>  
+
+    <div class="contact-info">  
+
+        <a href="mailto:fadilaarizqy@gmail.com" class="contact-item">  
+            <i class='bx bx-envelope'></i>  
+            <div>  
+                <h3>Email</h3>  
+                <p>fadilaarizqy@gmail.com</p>  
+            </div>  
+        </a>  
+
+        <a href="https://wa.me/62895428460832"  
+           target="_blank" rel="noopener noreferrer"  
+           class="contact-item">  
+            <i class='bx bxl-whatsapp'></i>  
+            <div>  
+                <h3>WhatsApp</h3>  
+                <p>0895428460832</p>  
+            </div>  
+        </a>  
+
+        <div class="contact-item">  
+            <i class='bx bx-map'></i>  
+            <div>  
+                <h3>Location</h3>  
+                <p>Krian, Sidoarjo, Jawa Timur</p>  
+            </div>  
+        </div>  
+
+    </div>  
+
+    <!-- CONTACT FORM -->  
+    <form id="contact-form">  
+
+        <div class="input-box">  
+            <div class="input-field">  
+                <input type="text" name="from_name" placeholder="Full Name" required>  
+                <span class="focus"></span>  
+            </div>  
+
+            <div class="input-field">  
+                <input type="email" name="from_email" placeholder="Email Address" required>  
+                <span class="focus"></span>  
+            </div>  
+        </div>  
+
+        <div class="input-box">  
+            <div class="input-field">  
+                <input type="tel" name="phone" placeholder="Mobile Number">  
+                <span class="focus"></span>  
+            </div>  
+
+            <div class="input-field">  
+                <input type="text" name="subject" placeholder="Email Subject" required>  
+                <span class="focus"></span>  
+            </div>  
+        </div>  
+
+        <div class="textarea-field">  
+            <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>  
+            <span class="focus"></span>  
+        </div>  
+
+        <div class="btn-box btns">  
+            <button type="submit" class="btn" id="send-btn">  
+                Send Message  
+            </button>  
+        </div>  
+
+        <p id="form-status" role="status" aria-live="polite"></p>  
+
+    </form>  
+</section>  
+
+<!-- FOOTER -->  
+<footer class="footer">  
+    <div class="footer-text">  
+        <p>Copyright &copy; 2026 | All Rights Reserved.</p>  
+    </div>  
+
+    <div class="footer-iconTop">  
+        <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>  
+    </div>  
+</footer>  
+
+<!-- JAVASCRIPT LIBRARIES -->  
+<script src="https://unpkg.com/scrollreveal"></script>  
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>  
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>  
+
+<script src="script.js"></script>
+
+</body>  
+    </html>  
