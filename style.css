@@ -1,6 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 
+/* ===== GLOBAL ===== */
 * {
     margin: 0;
     padding: 0;
@@ -46,7 +47,7 @@ span {
     color: var(--light-red);
 }
 
-/* HEADER */
+/* ===== HEADER ===== */
 .header {
     position: fixed;
     top: 0;
@@ -86,7 +87,44 @@ span {
     cursor: pointer;
 }
 
-/* HOME */
+/* ===== LANGUAGE SWITCH ===== */
+.language-switch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    margin-left: 2rem;
+    flex-shrink: 0;
+}
+
+.language-switch button {
+    padding: .6rem 1.2rem;
+    background: transparent;
+    color: #aaa;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.language-switch button:hover {
+    color: var(--light-red);
+}
+
+.language-switch button.active {
+    color: var(--text-color);
+    background: var(--main-color);
+    box-shadow: 0 0 .8rem rgba(139, 0, 0, .4);
+}
+
+.language-switch button:focus-visible {
+    outline: .2rem solid var(--light-red);
+    outline-offset: .3rem;
+}
+
+/* ===== HOME ===== */
 .home {
     display: flex;
     justify-content: center;
@@ -168,7 +206,7 @@ span {
     box-shadow: none;
 }
 
-/* ABOUT */
+/* ===== ABOUT ===== */
 .about {
     display: flex;
     justify-content: center;
@@ -196,7 +234,7 @@ span {
     line-height: 1.7;
 }
 
-/* ABOUT READ MORE */
+/* ===== ABOUT READ MORE ===== */
 .about-more-info {
     margin-top: 2.5rem;
     padding: 2rem;
@@ -249,7 +287,7 @@ span {
     overflow-wrap: anywhere;
 }
 
-/* EDUCATION */
+/* ===== EDUCATION ===== */
 .education h2 {
     margin-bottom: 5rem;
 }
@@ -328,7 +366,7 @@ span {
     line-height: 1.6;
 }
 
-/* SERVICES */
+/* ===== SERVICES ===== */
 .services h2 {
     margin-bottom: 5rem;
 }
@@ -371,7 +409,7 @@ span {
     margin: 1rem 0 3rem;
 }
 
-/* SERVICE GALLERY */
+/* ===== SERVICE GALLERY ===== */
 .service-gallery {
     display: none;
     width: 100%;
@@ -426,7 +464,7 @@ span {
     gap: 2.5rem;
 }
 
-/* GALLERY ITEM */
+/* ===== GALLERY ITEM ===== */
 .gallery-item {
     background: var(--second-bg-color);
     padding: 1.5rem;
@@ -492,7 +530,7 @@ span {
     color: #ddd;
 }
 
-/* PORTFOLIO */
+/* ===== PORTFOLIO ===== */
 .portfolio {
     background: var(--second-bg-color);
 }
@@ -570,7 +608,7 @@ span {
     color: var(--second-bg-color);
 }
 
-/* PORTFOLIO DETAIL BUTTON */
+/* ===== PORTFOLIO DETAIL BUTTON ===== */
 .portfolio-detail-btn {
     display: inline-flex;
     justify-content: center;
@@ -591,7 +629,7 @@ span {
     transform: scale(1.1);
 }
 
-/* PORTFOLIO DETAIL PAGE */
+/* ===== PORTFOLIO DETAIL PAGE ===== */
 .portfolio-container[hidden],
 .portfolio-detail[hidden] {
     display: none !important;
@@ -678,7 +716,7 @@ span {
     display: none !important;
 }
 
-/* ACHIEVEMENTS */
+/* ===== ACHIEVEMENTS ===== */
 .achievements h2 {
     margin-bottom: 4rem;
 }
@@ -721,7 +759,7 @@ span {
     line-height: 1.7;
 }
 
-/* CONTACT */
+/* ===== CONTACT ===== */
 .contact {
     background: var(--second-bg-color);
 }
@@ -730,7 +768,7 @@ span {
     margin-bottom: 3rem;
 }
 
-/* CONTACT INFORMATION */
+/* ===== CONTACT INFORMATION ===== */
 .contact-info {
     max-width: 70rem;
     margin: 0 auto 3rem;
@@ -783,7 +821,7 @@ span {
     color: var(--light-red);
 }
 
-/* CONTACT FORM */
+/* ===== CONTACT FORM ===== */
 .contact form {
     max-width: 70rem;
     margin: 1rem auto;
@@ -844,7 +882,7 @@ span {
     box-shadow: none;
 }
 
-/* CONTACT FORM STATUS */
+/* ===== CONTACT FORM STATUS ===== */
 #form-status {
     margin-top: 1.5rem;
     font-size: 1.5rem;
@@ -860,7 +898,7 @@ span {
     color: #ff5252;
 }
 
-/* FOOTER */
+/* ===== FOOTER ===== */
 .footer {
     display: flex;
     justify-content: space-between;
@@ -893,7 +931,7 @@ span {
     color: var(--bg-color);
 }
 
-/* FLOATING SPARKLES */
+/* ===== FLOATING SPARKLES ===== */
 .sparkle {
     position: fixed;
     bottom: -2rem;
@@ -921,7 +959,7 @@ span {
     }
 }
 
-/* RESPONSIVE TABLET */
+/* ===== RESPONSIVE TABLET ===== */
 @media (max-width: 991px) {
     html {
         font-size: 55%;
@@ -949,9 +987,13 @@ span {
         gap: 2.5rem;
         padding: 2rem;
     }
+
+    .language-switch {
+        margin-left: 1rem;
+    }
 }
 
-/* RESPONSIVE MOBILE */
+/* ===== RESPONSIVE MOBILE ===== */
 @media (max-width: 768px) {
     #menu-icon {
         display: block;
@@ -976,6 +1018,17 @@ span {
         display: block;
         font-size: 2rem;
         margin: 3rem 0;
+    }
+
+    .language-switch {
+        margin-left: auto;
+        margin-right: 1.5rem;
+        gap: .3rem;
+    }
+
+    .language-switch button {
+        font-size: 1.2rem;
+        padding: .5rem 1rem;
     }
 
     .home {
@@ -1017,7 +1070,6 @@ span {
         grid-template-columns: 1fr;
     }
 
-    /* EDUCATION MOBILE */
     .education-container {
         max-width: 100%;
     }
@@ -1031,12 +1083,10 @@ span {
         font-size: 2rem;
     }
 
-    /* ABOUT MOBILE */
     .about-more-info {
         text-align: left;
     }
 
-    /* PORTFOLIO DETAIL MOBILE */
     .portfolio-detail-content {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -1056,7 +1106,7 @@ span {
     }
 }
 
-/* RESPONSIVE SMALL MOBILE */
+/* ===== RESPONSIVE SMALL MOBILE ===== */
 @media (max-width: 617px) {
     .services-container,
     .portfolio-container,
@@ -1064,78 +1114,4 @@ span {
         grid-template-columns: 1fr;
     }
 
-    .contact form .input-box .input-field {
-        width: 100%;
-    }
-
-    .contact-info .contact-item {
-        flex: 1 1 100%;
-    }
-
-    .home-content h1 {
-        font-size: 4rem;
-    }
-
-    .heading {
-        font-size: 3.5rem;
-    }
-
-    /* EDUCATION SMALL MOBILE */
-    .education-box {
-        gap: 1.2rem;
-        padding: 1.5rem;
-    }
-
-    .education-icon {
-        width: 4.8rem;
-        height: 4.8rem;
-        font-size: 2.4rem;
-    }
-
-    .education-container::before {
-        left: 3.9rem;
-    }
-
-    .education-content h3 {
-        font-size: 1.8rem;
-    }
-
-    .education-content p {
-        font-size: 1.4rem;
-    }
-
-    .education-year {
-        font-size: 1.3rem;
-    }
-
-    .gallery-item img {
-        height: 25rem;
-    }
-
-    /* ABOUT SMALL MOBILE */
-    .about-info-table th,
-    .about-info-table td {
-        font-size: 1.25rem;
-        padding: 1rem .5rem;
-    }
-
-    .about-info-table th {
-        width: 28%;
-    }
-
-    /* PORTFOLIO DETAIL SMALL MOBILE */
-    .portfolio-detail-content {
-        padding: 1.5rem;
-    }
-
-    .portfolio-detail-text h2 {
-        font-size: 2.5rem;
-    }
-
-    .portfolio-detail-text p {
-        font-size: 1.5rem;
-    }
-}
-
-/* RESPONSIVE VERY SMALL MOBILE */
-@media (max-
+    .conta
