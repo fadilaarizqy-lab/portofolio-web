@@ -172,6 +172,7 @@ function updateTypedText() {
 
     if (typedInstance) {
         typedInstance.destroy();
+        typedInstance = null;
     }
 
     typedElement.textContent = '';
@@ -399,7 +400,6 @@ const galleryTitle = document.querySelector('#gallery-title');
 const galleryDescription = document.querySelector('#gallery-description');
 const galleryContainer = document.querySelector('#gallery-container');
 const backService = document.querySelector('#back-service');
-
 
 /* ===== DATA KARYA SERVICES ===== */
 
@@ -631,7 +631,6 @@ portfolioButtons.forEach(button => {
             behavior: 'smooth',
             block: 'start'
         });
-
     });
 });
 
@@ -658,7 +657,6 @@ if (portfolioBack) {
             behavior: 'smooth',
             block: 'start'
         });
-
     });
 }
 
@@ -678,6 +676,5 @@ for (let i = 0; i < 22; i++) {
     sparkle.style.fontSize = (1 + Math.random() * 1.5) + 'rem';
 
     document.body.appendChild(sparkle);
-
-    }
-    
+        }
+        
