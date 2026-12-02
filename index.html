@@ -27,16 +27,35 @@
             <a href="#achievements">Achievements</a>
             <a href="#contact">Contact</a>
         </nav>
+
+        <!-- LANGUAGE SWITCHER -->
+        <div class="language-switcher">
+            <button type="button" class="lang-btn active" data-lang="id">
+                Bahasa Indonesia
+            </button>
+
+            <button type="button" class="lang-btn" data-lang="en">
+                English
+            </button>
+        </div>
     </header>
 
     <!-- HOME -->
     <section class="home" id="home">
         <div class="home-content">
-            <h3>Halo, Nama Saya</h3>
-            <h1>Fadil'la Arizqy Pratama</h1>
-            <h3>Saya Adalah <span class="multiple-text"></span></h3>
 
-            <p>Saya merupakan siswa SMK Krian 1 Sidoarjo dari jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan pada dunia teknologi dan pemrograman. Selain mengikuti kegiatan pembelajaran di jurusan RPL, saya juga bergabung dalam Axioo Class Program (ACP) sebagai wadah untuk memperluas pengetahuan serta mengasah keterampilan saya di bidang teknologi.</p>
+            <h3 id="home-greeting">Halo, Nama Saya</h3>
+
+            <h1>Fadil'la Arizqy Pratama</h1>
+
+            <h3>
+                <span id="home-role-label">Saya Adalah</span>
+                <span class="multiple-text"></span>
+            </h3>
+
+            <p id="home-description">
+                Saya merupakan siswa SMK Krian 1 Sidoarjo dari jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan pada dunia teknologi dan pemrograman. Selain mengikuti kegiatan pembelajaran di jurusan RPL, saya juga bergabung dalam Axioo Class Program (ACP) sebagai wadah untuk memperluas pengetahuan serta mengasah keterampilan saya di bidang teknologi.
+            </p>
 
             <div class="social-media">
                 <a href="https://wa.me/62895428460832"><i class='bx bxl-whatsapp'></i></a>
@@ -50,6 +69,7 @@
             <a href="./CV-Fadil-Arizqy-Pratama%20(1).pdf" class="btn" download>
                 <i class='bx bx-download'></i> Download CV
             </a>
+
         </div>
 
         <div class="home-img">
@@ -59,43 +79,57 @@
 
     <!-- ABOUT -->
     <section class="about" id="about">
+
         <div class="about-img">
             <img src="foto2.jpg" alt="About portfolio-layer">
         </div>
 
         <div class="about-content">
-            <h2 class="heading">About <span>Me</span></h2>
+
+            <h2 class="heading" id="about-heading">
+                About <span>Me</span>
+            </h2>
+
             <h3>Frontend Developer!</h3>
 
-            <p>Sebagai pelajar Rekayasa Perangkat Lunak, saya memiliki ketertarikan pada dunia teknologi dan kreativitas digital. Saya senang mengeksplorasi ide, mempelajari hal-hal baru, serta menggabungkan teknologi dan kreativitas untuk menghasilkan sebuah karya yang menarik dan bermanfaat.
+            <p id="about-description">Sebagai pelajar Rekayasa Perangkat Lunak, saya memiliki ketertarikan pada dunia teknologi dan kreativitas digital. Saya senang mengeksplorasi ide, mempelajari hal-hal baru, serta menggabungkan teknologi dan kreativitas untuk menghasilkan sebuah karya yang menarik dan bermanfaat.
 
 Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha mengembangkan kemampuan, memperluas wawasan, serta meningkatkan kualitas diri. Bagi saya, setiap proses merupakan kesempatan untuk tumbuh dan menciptakan sesuatu yang lebih baik.</p>
 
-            <a href="javascript:void(0)" class="btn" id="about-read-more">Read More</a>
+            <a href="javascript:void(0)" class="btn" id="about-read-more">
+                Read More
+            </a>
 
             <!-- ABOUT INFORMATION -->
             <div class="about-more-info" id="about-more-info" hidden>
-                <h3>Personal Information</h3>
+
+                <h3 id="personal-info-title">Personal Information</h3>
 
                 <table class="about-info-table">
+
                     <tr>
-                        <th>Name</th>
+                        <th id="info-name-label">Name</th>
                         <td>Fadil'la Arizqy Pratama</td>
                     </tr>
+
                     <tr>
-                        <th>Address</th>
+                        <th id="info-address-label">Address</th>
                         <td>Krian, Sidoarjo, Jawa Timur</td>
                     </tr>
+
                     <tr>
-                        <th>School</th>
+                        <th id="info-school-label">School</th>
                         <td>SMK Krian 1 Sidoarjo</td>
                     </tr>
+
                     <tr>
-                        <th>Major</th>
+                        <th id="info-major-label">Major</th>
                         <td>Rekayasa Perangkat Lunak (RPL)</td>
                     </tr>
+
                 </table>
             </div>
+
         </div>
     </section>
 
@@ -189,10 +223,9 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
     <section class="portfolio" id="portfolio">
         <h2 class="heading">Latest <span>Project</span></h2>
 
-        <!-- DAFTAR PROJECT -->
         <div class="portfolio-container" id="portfolio-list">
 
-            <!-- PROJECT 1: WORDPRESS -->
+            <!-- PROJECT 1 -->
             <div class="portfolio-box">
                 <img src="portofolio1.jpg" alt="Project WordPress">
                 <div class="portfolio-layer">
@@ -204,7 +237,7 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
                 </div>
             </div>
 
-            <!-- PROJECT 2: GOOGLE COLAB -->
+            <!-- PROJECT 2 -->
             <div class="portfolio-box">
                 <img src="portofolio2.jpg" alt="Project Google Colab">
                 <div class="portfolio-layer">
@@ -216,7 +249,7 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
                 </div>
             </div>
 
-            <!-- PROJECT 3: BUDI DAYA KANGKUNG -->
+            <!-- PROJECT 3 -->
             <div class="portfolio-box">
                 <img src="portofolio3.jpg" alt="Project Budi Daya Kangkung">
                 <div class="portfolio-layer">
@@ -256,7 +289,6 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
                         <i class='bx bx-link-external'></i> View Project
                     </a>
 
-                    <!-- TAMBAHAN: DOKUMENTASI TANAMAN TOGA -->
                     <a href="https://drive.google.com/drive/folders/1ftGlvbVgua8xS9YlnPD0QStskaYRs6bs"
                        target="_blank"
                        rel="noopener noreferrer"
@@ -268,10 +300,8 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
                     </a>
 
                 </div>
-
             </div>
         </div>
-
     </section>
 
     <!-- ACHIEVEMENTS -->
@@ -328,7 +358,6 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
                 <p>Mengikuti sertifikasi HTML melalui platform SoloLearn. Melalui pembelajaran dan sertifikasi ini, saya memperoleh pemahaman mengenai dasar-dasar HTML serta cara menggunakannya untuk membuat dan menyusun struktur halaman website.</p>
             </div>
 
-            <!-- SERTIFIKAT 7: INTRODUCTION TO CSS -->
             <div class="achievement-box">
                 <a href="sertifikat7.jpg" target="_blank" rel="noopener">
                     <img src="sertifikat7.jpg" alt="Sertifikat Introduction to CSS">
@@ -439,4 +468,4 @@ Melalui setiap pengalaman, pembelajaran, dan tantangan, saya terus berusaha meng
 
 </body>
     </html>
-    
+                
