@@ -417,13 +417,20 @@ span {
 }
 
 /* ===== GRAPHIC DESIGNER BUTTON SIZE ===== */
-.services-box .service-btn[data-category="graphic"] {
-    display: inline-block;
-    width: auto;
-    padding: .8rem 2rem;
-    font-size: 1.4rem;
-    letter-spacing: .05rem;
+.services-container .services-box:nth-of-type(2) .btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: fit-content !important;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 0;
+    padding: 1rem 2.8rem !important;
+    font-size: 1.6rem !important;
+    letter-spacing: .1rem;
     white-space: nowrap;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* ===== SERVICE GALLERY ===== */
@@ -1087,17 +1094,4 @@ span {
     .portfolio-container,
     .achievement-container,
     .gallery-container {
-        grid-template-columns: 1fr;
-    }
-
-    .education-container {
-        max-width: 100%;
-    }
-
-    .education-box {
-        gap: 1.5rem;
-        padding: 1.8rem;
-    }
-
-    .education-content h3 {
-        font-size: 2re
+    
