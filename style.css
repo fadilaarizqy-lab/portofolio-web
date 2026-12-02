@@ -88,7 +88,8 @@ span {
 }
 
 /* ===== LANGUAGE SWITCH ===== */
-.language-switch {
+.language-switch,
+.language-switcher {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -97,29 +98,36 @@ span {
     flex-shrink: 0;
 }
 
-.language-switch button {
+.language-switch button,
+.language-switcher button {
     padding: .6rem 1.2rem;
     background: transparent;
     color: #aaa;
     font-family: 'Poppins', sans-serif;
     font-size: 1.3rem;
-    font-weight: 500;
+    font-weight: 600;
+    border: .1rem solid var(--light-red);
     border-radius: 2rem;
     cursor: pointer;
     transition: .3s ease;
 }
 
-.language-switch button:hover {
-    color: var(--light-red);
+.language-switch button:hover,
+.language-switcher button:hover {
+    color: #fff;
+    background: rgba(139, 0, 0, .35);
 }
 
-.language-switch button.active {
+.language-switch button.active,
+.language-switcher button.active {
     color: var(--text-color);
     background: var(--main-color);
-    box-shadow: 0 0 .8rem rgba(139, 0, 0, .4);
+    border-color: var(--light-red);
+    box-shadow: 0 0 .8rem rgba(139, 0, 0, .5);
 }
 
-.language-switch button:focus-visible {
+.language-switch button:focus-visible,
+.language-switcher button:focus-visible {
     outline: .2rem solid var(--light-red);
     outline-offset: .3rem;
 }
@@ -988,7 +996,8 @@ span {
         padding: 2rem;
     }
 
-    .language-switch {
+    .language-switch,
+    .language-switcher {
         margin-left: 1rem;
     }
 }
@@ -1020,13 +1029,15 @@ span {
         margin: 3rem 0;
     }
 
-    .language-switch {
+    .language-switch,
+    .language-switcher {
         margin-left: auto;
         margin-right: 1.5rem;
         gap: .3rem;
     }
 
-    .language-switch button {
+    .language-switch button,
+    .language-switcher button {
         font-size: 1.2rem;
         padding: .5rem 1rem;
     }
@@ -1097,21 +1108,4 @@ span {
         min-height: 22rem;
     }
 
-    .portfolio-detail-image img {
-        max-height: 35rem;
-    }
-
-    .portfolio-detail-text h2 {
-        font-size: 2.8rem;
-    }
-}
-
-/* ===== RESPONSIVE SMALL MOBILE ===== */
-@media (max-width: 617px) {
-    .services-container,
-    .portfolio-container,
-    .achievement-container {
-        grid-template-columns: 1fr;
-    }
-
-    .conta
+ 
