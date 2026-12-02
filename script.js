@@ -377,8 +377,13 @@ const detailDescription = document.querySelector('#detail-description');
 const detailExtra = document.querySelector('#detail-extra');
 const detailLink = document.querySelector('#detail-link');
 
-/* ===== TAMBAHAN DOKUMENTASI TOGA ===== */
+/* ===== TOMBOL DOKUMENTASI TOGA ===== */
 const togaDocumentation = document.querySelector('#toga-documentation');
+
+/* Pastikan tombol tersembunyi saat halaman pertama dibuka */
+if (togaDocumentation) {
+    togaDocumentation.style.display = 'none';
+}
 
 /* ===== OPEN PORTFOLIO DETAIL ===== */
 portfolioButtons.forEach(button => {
@@ -413,6 +418,7 @@ portfolioButtons.forEach(button => {
             detailExtra.textContent = project.extra;
         }
 
+        /* TOMBOL VIEW PROJECT */
         if (detailLink) {
             if (project.link) {
                 detailLink.href = project.link;
@@ -422,9 +428,13 @@ portfolioButtons.forEach(button => {
             }
         }
 
-        /* TOMBOL TOGA HANYA UNTUK PROYEK KANGKUNG */
+        /* DOKUMENTASI TOGA HANYA DI PORTOFOLIO 3 */
         if (togaDocumentation) {
-            togaDocumentation.hidden = projectName !== 'kangkung';
+            if (projectName === 'kangkung') {
+                togaDocumentation.style.display = 'inline-flex';
+            } else {
+                togaDocumentation.style.display = 'none';
+            }
         }
 
         portfolioList.hidden = true;
@@ -451,6 +461,11 @@ if (portfolioBack) {
         portfolioDetail.hidden = true;
         portfolioList.hidden = false;
 
+        /* Sembunyikan kembali tombol TOGA */
+        if (togaDocumentation) {
+            togaDocumentation.style.display = 'none';
+        }
+
         history.replaceState(null, '', '#portfolio');
 
         portfolioList.scrollIntoView({
@@ -476,5 +491,5 @@ for (let i = 0; i < 22; i++) {
 
     document.body.appendChild(sparkle);
 
-                    }
-        
+        }
+                
